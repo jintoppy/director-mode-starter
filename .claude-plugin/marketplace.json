@@ -1,0 +1,12 @@
+{
+  "name": "director-mode-community",
+  "owner": {
+    "name": "Director Mode"
+  },
+  "plugins": [
+    {
+      "name": "director-mode-starter",
+      "source": "./plugins/director-mode-starter"
+    }
+  ]
+}

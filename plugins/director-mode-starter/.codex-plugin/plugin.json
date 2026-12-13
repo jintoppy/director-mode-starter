@@ -1,0 +1,14 @@
+{
+  "name": "director-mode-starter",
+  "version": "0.1.2",
+  "author": {
+    "name": "Director Mode"
+  },
+  "description": "Plan an original short film with timed shots, captions, camera direction and sound cues.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Director Mode Starter",
+    "shortDescription": "Plan a timed storyboard for a short film",
+    "category": "Productivity"
+  }
+}
