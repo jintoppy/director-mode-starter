@@ -4,6 +4,21 @@ Make a timed storyboard in Claude Code or local Codex. No renderer or account is
 The skill contains instructions only and makes no external calls. The host assistant processes
 your prompt. Keep private information out of it.
 
+## Install from GitHub
+
+For Claude Code, start from a folder where you can keep the checkout.
+
+    git clone --depth=1 https://github.com/jintoppy/director-mode-starter.git
+    cd director-mode-starter
+    claude plugin install director-mode-starter --marketplace ./
+
+For local Codex with its CLI installed, the marketplace can be added directly.
+
+    codex plugin marketplace add jintoppy/director-mode-starter
+    codex plugin add director-mode-starter@director-mode-community
+
+## Install from an existing checkout
+
 From this marketplace folder, use the commands for your client.
 
 Claude Code with marketplace support
@@ -25,3 +40,7 @@ Restart the client and start a new session. In Claude Code use
 
 Try asking for a 30-second vertical story about a night owl mistaking a reflection
 for the moon. Check the timestamps, captions and spoken lines before production.
+
+## Free use
+
+Use Starter free of charge for personal and client projects. You can sell or share your finished work. To share the plugin, send the [official repository link](https://github.com/jintoppy/director-mode-starter). The [licence](plugins/director-mode-starter/LICENSE) prohibits redistributing or reselling the plugin itself.
