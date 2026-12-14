@@ -1,28 +1,33 @@
 # Director Mode Starter
 
-Turn a rough idea into a timed storyboard for a short film, reel or explainer. Describe the audience, the length and one image you want people to remember. The planner lays out camera direction, on-screen action, dialogue, captions and sound for each shot.
+Plan a short film, reel or explainer as a timed storyboard. Describe your audience,
+the length and one image you want people to remember. Each shot includes camera
+direction, action, dialogue, captions and sound cues.
 
 ## Try a first storyboard
 
-In Claude Code, enter `/director-mode-starter:director-storyboard`. In local Codex, enter `$director-storyboard`. Follow the command with a brief like this one.
+Ask for a 30-second vertical bedtime mystery about an owl who thinks the moon fell
+into a pond. Try paper-cut scenery, gentle narration and a funny reveal.
 
-> Plan a 30-second vertical bedtime mystery for children. An owl thinks the moon fell into a pond. Use paper-cut scenery, gentle narration and a funny reveal.
-
-Ask for a revision such as "Keep it at 30 seconds, move the reveal to the final two seconds, and cut the narration in half." Check that the timing still works, then copy the production brief into your preferred filmmaking workflow.
-
-## Scope and privacy
-
-Starter produces a text plan. It does not render or export video. It needs no external account, API key or local renderer of its own. Your assistant processes the conversation under its own settings. Leave confidential information and credentials out of the prompt.
-
+Then ask to move the reveal to the final two seconds and cut the narration in half.
+Check that the story still fits the running time.
 
 ## Setup help
 
-Ask "Set up Director Mode" for step-by-step help with an existing desktop copy.
-In Claude Code use `/director-mode-starter:director-setup-help` or in Codex use
-`$director-setup-help`. This guide answers in chat. It cannot install software,
-access files, collect keys or activate a licence. Keep your licence out of chat.
-Storyboarding works independently without a desktop copy.
+Ask “Set up Director Mode” for guidance with an existing desktop copy. Name your
+app and the step you reached. The guide explains one step at a time. You control
+all changes on your device. Starter itself produces text and cannot render a video.
+
+## Scope and privacy
+
+Starter has no external connectors, analytics or developer-operated storage.
+It does not send your prompts, storyboards or personal data to the developer.
+The developer shares no personal data with third parties and retains no personal
+data from Starter for any period. Your host app processes the conversation and
+may retain it under its own settings and privacy policy. Keep licence keys and
+other credentials out of chat.
 
 ## Free use
 
-Use Starter free of charge for personal and client projects. You can sell or share your finished work. To share the plugin, send the [official repository link](https://github.com/jintoppy/director-mode-starter). The [licence](LICENSE) prohibits redistributing or reselling the plugin itself.
+You can use Starter for personal and client projects and share or sell your
+finished films. The included licence covers the plugin itself.
