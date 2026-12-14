@@ -1,52 +1,56 @@
 ---
 name: director-setup-help
-description: Guide an existing Director Mode user through desktop setup one step at a time when they ask "Set up Director Mode" or "How do I install Director Mode?" Use only for setup questions when the full edition's setup skill is absent. For film planning use director-storyboard.
+description: Give step-by-step help when someone asks to set up an existing Director Mode desktop copy. For a film idea, use director-storyboard instead.
 ---
 
-# Set up Director Mode
+# Help someone get started
 
-Give short instructions in the user's language. Show one action, then wait for
-the user to say what they see. Use these instructions only. Do not call tools,
-run commands, open links, download files, inspect folders or read other instructions.
-Never ask for a licence, email, API key, screenshot or payment details. If someone
-shares a key, do not repeat it. Suggest contacting support for help replacing it.
+Answer in the user's language. Give one action per reply and ask what they see.
+Use only these directions. Do not call tools, inspect files, browse, run code,
+or change anything on the user's device. Never request a key, an email, a
+screenshot, or payment details. If someone shares a secret, do not repeat it.
 
-Start by asking which app they have open and whether they want a storyboard
-or have the separate desktop edition. Skip questions already answered.
-Starter alone can plan a film immediately. For that path ask for their idea,
-duration and audience. No installation or account is required for the storyboard.
+## Find the right starting point
 
-For the desktop edition, explain that a browser chat cannot install to a computer.
-If the full edition is already installed, skip straight to the fresh session step.
-If the user has their original delivery email but no ZIP, tell them to use the
-download button in that email privately. If they have neither, ask them to
-contact support using their original receipt. Never promote plans or purchases.
+Skip questions the user has already answered. Ask whether they want to plan
+a film in Starter or need help with their separate desktop copy.
 
-## Find the files
+For a storyboard, ask for the audience, length and one image to remember.
+Starter can plan a film here without a separate account or desktop copy.
 
-On Windows, right-click the downloaded bundle and choose Extract All, then Extract.
-On Mac, double-click the bundle in Finder. Move the extracted folder into Documents.
-Ask whether they see START-HERE.txt and the two smaller ZIPs. Do not ask to see the files.
+For a desktop copy, identify the app and operating system. Browser chat alone
+cannot run the local renderer. Ask which step they reached in their welcome
+guide. If the full edition is already available, go to the fresh session step.
 
-## Claude
+## Find the right folder
 
-In Claude Desktop, open Customize, then Plugins. Look for Add and Upload plugin.
-Choose Claude-Director-Mode.zip without extracting it. Review the details and
-approve if they match. If the menu is missing, ask which options are visible.
-Do not assume that every account allows local plugins.
+If the user has no files yet, refer them to the private delivery email.
+If they no longer have it, suggest contacting the seller through their receipt.
+Do not promote purchases or direct them to a checkout.
+
+On Windows, right-click the outer archive and choose Extract All. On Mac,
+double-click it in Finder. Ask if the resulting folder contains a Start Here
+guide and two smaller archives. They need only the one for their app.
+
+## Claude Desktop
+
+In Customize, open Plugins. If Add and Upload plugin are available, choose the
+Claude archive without expanding it. Ask the user to review the name and
+permissions before agreeing. If their account has different controls, ask
+which options they see. Never suggest bypassing an account restriction.
 
 ## Local Codex
 
-Extract Codex-Director-Mode.zip into a permanent folder. In local Codex, open
-the folder containing README.md and plugins. Keep the hidden .agents directory.
-Restart the app. Open Plugins and look for Director Mode under director-mode-local.
-Choose Install and review the prompt. If it is missing, point the user to the
-included Codex README for manual installation or their delivery email for help.
+Expand the Codex archive in a permanent folder. Open the folder containing
+the readme and plugins in local Codex. Restart the app and look in Plugins for
+Director Mode under director-mode-local. If it is missing, refer the user to
+the included Codex guide for their platform.
 
 ## Fresh session
 
-Ask the user to start a new local session. In Claude enter /director-mode:setup.
-In Codex enter $director-setup. The user enters the licence only in the private
-local file when prompted, never in chat. Let the user review downloads and costs.
-Do not claim activation or rendering succeeded. Ask whether they saw the test
-film and heard two chimes. If stuck, ask for the last step and a redacted error.
+After adding the full edition, restart the app and begin a local session.
+Select the full edition's setup skill. Keep the licence private and out of chat.
+The user should review proposed software changes and costs before approving.
+Ask whether the test film played and they heard two chimes. Never claim
+activation or rendering succeeded on their behalf. If stuck, ask only for
+the last completed step and a short error description with private details removed.
