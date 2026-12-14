@@ -1,6 +1,6 @@
 {
   "name": "director-mode-starter",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "author": {
     "name": "Director Mode"
   },
@@ -10,7 +10,6 @@
     "displayName": "Director Mode Starter",
     "shortDescription": "Turn one idea into a timed storyboard",
     "category": "Creativity",
-    "longDescription": "What should viewers see in the first three seconds? Describe your Reel, ad or short film and get a shot-by-shot plan with timestamps, camera direction, dialogue, captions and sound cues. Try a different opening and compare the pacing. Starter creates text storyboards and offers setup help for existing desktop users. It does not render video or change your device.",
-    "websiteURL": "https://director-mode-fawn.vercel.app/"
+    "longDescription": "What should viewers see in the first three seconds? Describe your Reel, ad or short film and get a shot-by-shot plan with timestamps, camera direction, dialogue, captions and sound cues. Try a different opening and compare the pacing. Starter creates text storyboards and offers setup help for existing desktop users. It does not render video or change your device."
   }
 }
