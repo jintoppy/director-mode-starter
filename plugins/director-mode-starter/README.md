@@ -14,6 +14,15 @@ Ask for a revision such as "Keep it at 30 seconds, move the reveal to the final 
 
 Starter produces a text plan. It does not render or export video. It needs no external account, API key or local renderer of its own. Your assistant processes the conversation under its own settings. Leave confidential information and credentials out of the prompt.
 
+
+## Setup help
+
+Ask "Set up Director Mode" for step-by-step help with an existing desktop copy.
+In Claude Code use `/director-mode-starter:director-setup-help` or in Codex use
+`$director-setup-help`. This guide answers in chat. It cannot install software,
+access files, collect keys or activate a licence. Keep your licence out of chat.
+Storyboarding works independently without a desktop copy.
+
 ## Free use
 
 Use Starter free of charge for personal and client projects. You can sell or share your finished work. To share the plugin, send the [official repository link](https://github.com/jintoppy/director-mode-starter). The [licence](LICENSE) prohibits redistributing or reselling the plugin itself.

@@ -41,6 +41,15 @@ Restart the client and start a new session. In Claude Code use
 Try asking for a 30-second vertical story about a night owl mistaking a reflection
 for the moon. Check the timestamps, captions and spoken lines before production.
 
+
+## Setup help
+
+Ask "Set up Director Mode" for step-by-step help with an existing desktop copy.
+In Claude Code use `/director-mode-starter:director-setup-help` or in Codex use
+`$director-setup-help`. This guide answers in chat. It cannot install software,
+access files, collect keys or activate a licence. Keep your licence out of chat.
+Storyboarding works independently without a desktop copy.
+
 ## Free use
 
 Use Starter free of charge for personal and client projects. You can sell or share your finished work. To share the plugin, send the [official repository link](https://github.com/jintoppy/director-mode-starter). The [licence](plugins/director-mode-starter/LICENSE) prohibits redistributing or reselling the plugin itself.

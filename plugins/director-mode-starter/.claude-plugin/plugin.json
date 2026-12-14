@@ -1,8 +1,8 @@
 {
   "name": "director-mode-starter",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "author": {
     "name": "Director Mode"
   },
-  "description": "Plan an original short film with timed shots, captions, camera direction and sound cues."
+  "description": "Plan a timed storyboard or get step-by-step setup help for an existing Director Mode desktop copy."
 }
