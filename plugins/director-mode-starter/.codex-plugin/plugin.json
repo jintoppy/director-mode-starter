@@ -1,6 +1,6 @@
 {
   "name": "director-mode-starter",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "author": {
     "name": "Director Mode"
   },
@@ -9,7 +9,7 @@
   "interface": {
     "displayName": "Director Mode Starter",
     "shortDescription": "Plan a film or get setup help",
-    "category": "Productivity",
-    "longDescription": "Create a timed storyboard with shots, dialogue, captions and sound cues. Get step-by-step guidance for an existing Director Mode desktop copy. Starter answers in text and cannot install software or render video."
+    "category": "Creativity",
+    "longDescription": "Create a timed storyboard with shots, dialogue, captions and sound cues. Get step-by-step guidance for an existing Director Mode desktop copy. Starter answers in text and cannot change your device or render video."
   }
 }
