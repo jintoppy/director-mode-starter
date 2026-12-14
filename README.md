@@ -1,5 +1,9 @@
 # Director Mode Starter
 
+**[Director Mode website](https://director-mode-fawn.vercel.app/)** · [Watch a 30-second film](https://director-mode-fawn.vercel.app/?film=moon) · [Desktop setup guide](https://director-mode-fawn.vercel.app/start.html)
+
+Starter is free and helps you plan each shot. The sample film was rendered with the separate paid desktop edition.
+
 Make a timed storyboard in Claude Code or local Codex. No renderer or account is bundled.
 The skill contains instructions only and makes no external calls. The host assistant processes
 your prompt. Keep private information out of it.
